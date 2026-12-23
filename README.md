@@ -1,70 +1,85 @@
 # Golden Pond Kart 喜坤记 · 黄油蟹塘口大奖赛
 
-A polished, single-file, top-down kart racer set at golden hour on the earthen
-dike circuit of a Zhuhai crab pond. Blue pond water inside and out, green crab
-cages on the dike edge, white clams （白蚬） for boost, and mud puddles waiting
-to ruin your racing line.
+[![make.fun · best-kart-racer-game-20261222-1600](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+[![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/Laowang-588/makefun-kart-racer/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+[![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/Laowang-588/makefun-kart-racer/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
 
-Entry for the make.fun free contest "Make the best kart racer game".
+Golden hour on a Zhuhai crab-pond dike circuit. Race 3 laps around the
+blue ponds of 喜坤记黄油蟹 (Xikunji butter crab farm), past bobbing green
+crab cages and glowing dike lanterns. Grab white clams (白蚬) to charge
+your boost, drift the hairpins to charge it faster, tuck into a rival's
+slipstream, and stay out of the mud puddles — and out of the pond.
+
+You race three AI rivals — 坤哥， 嘉嘉 and 熙熙 — across three difficulty
+levels, from a lazy evening cruise to 坤哥亲征 (the boss himself, flat out).
+
+Contest entry for make.fun:
+https://make.fun/bounty/best-kart-racer-game-20261222-1600
 
 ## How to play
 
-Open `index.html` in any modern browser (double-click works — fully offline,
-no external assets, no CDN). Pick a kart colour and difficulty, hit
-**START RACE**, and beat 3 AI rival crab farmers over 3 laps.
+Open `game/index.html` in any modern browser — it is a single offline
+file with no external assets, fonts or CDN calls. Pick a difficulty,
+hit 开始比赛， and go on the green light.
+
+- **3 laps**, 4 checkpoints per lap, live position ranking and gaps.
+- **白蚬 (white clams)** refill your boost meter; they respawn.
+- **Drifting** through corners also charges boost.
+- **Slipstreaming** a rival charges boost too — slingshot past them.
+- **Mud puddles** make the kart slide; **pond water** off the dike is slow.
+- Finish screen shows full results, total time and best lap.
 
 ## Controls
 
 | Action | Keyboard | Touch |
 | --- | --- | --- |
+| Drive / brake-reverse | `W`/`S` or `↑`/`↓` | 油门 / 刹车 buttons |
 | Steer | `A`/`D` or `←`/`→` | ◀ ▶ buttons |
-| Accelerate | `W` or `↑` | GAS button |
-| Brake / reverse | `S` or `↓` | BRAKE button |
-| Clam boost | `SPACE` (uses boost meter) | ⚡ button |
-| Drift | `SHIFT` while steering | — |
-| Pause | `P` or `Esc` | — |
-| Mute | `M` or 🔊 button | 🔊 button |
+| Boost | `Space` | ⚡ button |
+| Drift | `Shift` (while steering) | 漂移 button |
+| Pause | `P` or `Esc` | ⏸ button |
+| Mute | `M` | 🔊 button |
+| Back on track | `R` | — |
 
 ## Features
 
-- Closed Catmull-Rom spline circuit (not an oval) with checkpoints via
-  continuous progress tracking, off-track slowdown on the grassy bank, and a
-  soft dike-edge barrier that pushes you back without trapping you.
-- 3 AI rivals (Ah Kun 阿坤， Jia Jia 嘉嘉， Xi Xi 熙熙） with waypoint/racing-line
-  following, corner braking, lane wobble, unstick recovery, and mild
-  rubber-banding so races stay close.
-- Live position ranking (1st–4th), lap counter (3 laps), race timer, best lap,
-  3-2-1-GO countdown, finish screen with full results and restart.
-- Pickups & hazards: white clams 白蚬 fill the boost meter, blue boost pads
-  give an instant surge, mud puddles bog you down, green crab cages on the
-  dike edge are solid obstacles.
-- Minimap with live kart dots, speedometer, boost meter, skid marks, dust and
-  boost-flame particles, camera look-ahead and impact shake.
-- Start screen with kart colour choice (6 colours) and 3 difficulties
-  (Easy / Normal / Pond Legend), pause menu, scenic menu camera pan.
-- WebAudio engine hum and bleeps (countdown, clam, boost, collisions, finish
-  fanfare), created only after a user gesture so nothing is autoplay-blocked;
-  mutable with `M`.
-- Golden-hour palette: shimmering pond sparkles, sunset reflection, reeds and
-  cattails, rocks, decorative crab cages floating in the ponds, checker
-  start/finish line, warm vignette.
-- Responsive canvas with devicePixelRatio scaling and resize handling;
-  on-screen touch controls appear on touch devices.
+- Top-down kart physics: velocity-based grip, drift slides, kart-to-kart
+  bumps, off-road pond drag, mud slipperiness.
+- Three AI rivals with personal racing lines, corner braking, boost use
+  and gentle rubber-banding; three difficulty levels.
+- Full race flow: menu with difficulty choice, 3-2-1 countdown, lap and
+  checkpoint tracking, live ranking, race timer, best lap, finish results
+  and one-click restart.
+- HUD: position, lap, timer, live standings with gaps, minimap with all
+  karts, speedometer, boost meter, wrong-way warning.
+- Hand-drawn Canvas scenery: golden-hour pond water with sun glitter,
+  green cylindrical crab cages, reeds, lanterns, tin-roof sheds, blue
+  work boats, checkered start line, checkpoint gates.
+- WebAudio sound (starts after your first tap/click): engine note that
+  follows speed, countdown beeps, clam pickup chime, boost whoosh,
+  splashes, lap jingle and a finish fanfare. `M` mutes.
+- Responsive canvas with speed-sensitive camera zoom; touch controls on
+  phones and tablets.
 
-## Notes
-
-- Single self-contained `index.html`; English UI with Chinese subtitle/flavour.
-- AI rivals that have not finished when you cross the line are shown as DNF
-  in the results.
-
-## Run the submission build
+## Build the make.fun entry
 
 ```sh
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
-Entry for https://make.fun/bounty/best-kart-racer-game-20261222-1600
+This copies `game/` and `screenshots/` into `out/` and writes
+`out/dossier.json` using the make.fun game kit in
+`vendor/makefun-game.ts`. Node standard library only; needs a Node
+version that runs TypeScript directly (23+, or 22.6+ with type stripping).
 
-[![make.fun · best-kart-racer-game-20261222-1600](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
-[![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/Laowang-588/makefun-kart-racer/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
-[![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/Laowang-588/makefun-kart-racer/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+## Layout
+
+- `game/index.html` — the whole game (HTML/CSS/JS, no dependencies)
+- `screenshots/` — cover and race screenshots
+- `main.ts` — entry builder (see above)
+- `vendor/makefun-game.ts` — make.fun game kit
+- `.makefun/owner.json` — entry owner wallet
+
+## License
+
+MIT — see `LICENSE`.
